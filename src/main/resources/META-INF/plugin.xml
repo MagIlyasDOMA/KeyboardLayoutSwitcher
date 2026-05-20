@@ -1,0 +1,25 @@
+<idea-plugin>
+    <id>com.magilyasdoma.keyboardlayoutswitcher</id>
+    <name>Keyboard Layout Switcher</name>
+    <vendor email="magilyas.doma.09@list.ru" url="https://github.com/MagIlyasDOMA">MagIlyasDOMA</vendor>
+
+    <description><![CDATA[
+        <h2>Keyboard Layout Switcher</h2>
+        <p>Switches keyboard layout for selected text between QWERTY and ЙЦУКЕН.</p>
+        <p>Example: "ghbdtn" → "привет" or "привет" → "ghbdtn"</p>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+    </extensions>
+
+    <actions>
+        <action id="KeyboardLayoutSwitcher.SwitchLayout"
+                class="com.magilyasdoma.keyboardlayoutswitcher.KeyboardLayoutSwitcherAction"
+                text="Switch Keyboard Layout"
+                description="Switches selected text between QWERTY and ЙЦУКЕН layouts">
+            <add-to-group group-id="EditorPopupMenu" anchor="first"/>
+        </action>
+    </actions>
+</idea-plugin>
